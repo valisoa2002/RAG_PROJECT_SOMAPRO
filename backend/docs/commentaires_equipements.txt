@@ -1,0 +1,232 @@
+Équipement MC143 (Compresseur à piston 30bars N°1) : Utilité air comprimé.
+Équipement MC145 (Compresseur à piston 10bars) : Utilité air comprimé.
+Équipement MC112 (Chaudière) : Équipement thermique principal.
+Équipement MC144 (Compresseur à piston 30bars N°2) : Utilité air comprimé.
+Équipement MC015 (Chiller 2) : Utilité de refroidissement.
+Équipement MC141 (Compresseur 30 bars àvis + piston) : Utilité air comprimé.
+Équipement MC142 (Compresseur 10bars à piston) : Utilité air comprimé.
+Équipement MC017 (Chiller 3) : Utilité de refroidissement.
+Équipement MC012 (Chiller 1) : Utilité de refroidissement.
+Équipement MC147 (Secheur d'air 30bars) : Sécheur d’air comprimé.
+Équipement MC146 (Secheur d'air 10bar) : Sécheur d’air comprimé.
+Équipement MC130 (Filtre prese à plaques) : Filtration, déminéralisation ou traitement d’eau.
+Équipement MC170 (Forage 2) : Pompes, forage et surpresseurs.
+Équipement MC137 (Extracteur d'air gel WC2) : Extraction et ventilation.
+Équipement MC158 (Surpresseur usine) : Pompes, forage et surpresseurs.
+Équipement MC179 (Pompe primaire alimentation agitateurs) : Pompes, forage et surpresseurs.
+Équipement MC133 (Pompe de transvasement (évac. Mélangeur)) : Pompes, forage et surpresseurs.
+Équipement MC169 (Pompe immergée pour forage) : Pompes, forage et surpresseurs.
+Équipement MC159 (CENTRIFUGAL HORIZONTAL PUMP, STAINLESS STEEL) : Pompes, forage et surpresseurs.
+Équipement MC227 (Pompe à alcool) : Pompes, forage et surpresseurs.
+Équipement MC150 (Extracteur d'air d'aspiration D500 N°1) : Extraction et ventilation.
+Équipement MC149 (Extracteur d'air spiral évaduaton 2) : Extraction et ventilation.
+Équipement MC009 (extracteur d'air D600 VRAC VRAC N°2) : Extraction et ventilation.
+Équipement MC173 (Pompe doseuse N°1) : Pompes, forage et surpresseurs.
+Équipement MC223 (transformateur 630 KVA -20kv/400V N° 12708-1) : Pertes propres estimées. Attention au double comptage avec un compteur général.
+Équipement MC156 (Demineralisateur) : Filtration, déminéralisation ou traitement d’eau.
+Équipement MC151 (Extracteur d'air d'aspiration D500 N°2) : Extraction et ventilation.
+Équipement MC124 (pompe de transvasement BAUME) : Pompes, forage et surpresseurs.
+Équipement MC005 (Pompe de transvasement N°2 Vrac) : Pompes, forage et surpresseurs.
+Équipement MC003 (Pompe de transvasement N°1 vrac) : Pompes, forage et surpresseurs.
+Équipement MC182 (Pompe évacuation eau traitée) : Pompes, forage et surpresseurs.
+Équipement MC181 (Pompe d'évacuation eaux usées de production) : Pompes, forage et surpresseurs.
+Équipement MC148 (Extracteur d'air spiral évaduaton 1) : Extraction et ventilation.
+Équipement MC166 (Forage 1) : Pompes, forage et surpresseurs.
+Équipement MC123 (Pompe de transvasement SHAMPOIN) : Pompes, forage et surpresseurs.
+Équipement MC007 (Pompe de transvasement N°3 Vrac) : Pompes, forage et surpresseurs.
+Équipement MC136 (Extracteur d'air gel WC1) : Extraction et ventilation.
+Équipement MC008 (extracteur d'air D600 VRAC VRAC N°1) : Extraction et ventilation.
+Équipement MC180 (Pompe secondaire pour transvasement eau traitée) : Pompes, forage et surpresseurs.
+Équipement MC174 (Pompe doseuse N°2) : Pompes, forage et surpresseurs.
+Équipement MC222 (Stabilisateur 600KVA) : Pertes propres estimées. Attention au double comptage avec un compteur général.
+Équipement MC122 (Pompe de transvasement COCO) : Pompes, forage et surpresseurs.
+Équipement MC190 (Gerbeur elctrique vert atelier impec) : Équipement électrique divers.
+Équipement MC183 (Gerbeur matière première) : Équipement électrique divers.
+Équipement MC157 (Surpreseur bureau) : Pompes, forage et surpresseurs.
+Équipement MC171 (Stabilisateur triphasé 4,5kVA) : Pertes propres estimées. Attention au double comptage avec un compteur général.
+Équipement MC168 (Stabilisateur 3000VA) : Pertes propres estimées. Attention au double comptage avec un compteur général.
+Équipement MC189 (Gerbeur elctrique gris atelier impec) : Équipement électrique divers.
+Équipement MC199 (Gerbeur Produits finis) : Équipement électrique divers.
+Équipement MC167 (Stabilisateur 3000VA) : Pertes propres estimées. Attention au double comptage avec un compteur général.
+Équipement MC129 (Pompe pneumatique javel) : Pompes, forage et surpresseurs.
+Équipement MC224 (2 CELLULES INTERRUPTEUR 24KV/400A) : Pertes propres estimées. Attention au double comptage avec un compteur général.
+Équipement MC218 (Balance 150kg VRAC) : Petits instruments de pesage.
+Équipement MC212 (Balance 100kg MP N°2) : Petits instruments de pesage.
+Équipement MC206 (Balance 1,5kg) : Petits instruments de pesage.
+Équipement MC207 (Balance 100kg) : Petits instruments de pesage.
+Équipement MC216 (Balance 1500g N°2 COCO) : Petits instruments de pesage.
+Équipement MC205 (Balance 01kg) : Petits instruments de pesage.
+Équipement MC220 (Balance 100kg soufflage) : Petits instruments de pesage.
+Équipement MC217 (Balance 100kg coco) : Petits instruments de pesage.
+Équipement MC211 (Balance 100kg MP N°1) : Petits instruments de pesage.
+Équipement MC214 (Balance 150kg IMPEC) : Petits instruments de pesage.
+Équipement MC209 (Balance de precision 220g) : Petits instruments de pesage.
+Équipement MC155 (Viscosimètre) : Instrument de laboratoire ou de contrôle.
+Équipement MC228 (Balance HOKLEE 200KG) : Petits instruments de pesage.
+Équipement MC219 (Balance 2000g VRAC) : Petits instruments de pesage.
+Équipement MC213 (Balance 100kg MP N°3) : Petits instruments de pesage.
+Équipement MC210 (Balance 1kg) : Petits instruments de pesage.
+Équipement MC215 (Balance 1500g N°1 COCO) : Petits instruments de pesage.
+Équipement MC225 (CENTRALE SOLAIRE150KW 3 ONDULEURS / 01 MONITORING) : Production solaire non représentée dans kwh_consomme. Prévoir une table de génération séparée.
+Équipement MC193 (Chariot bleu N°1 IMPEC) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC197 (Chariot bleu N°1 souflage) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC192 (Chariot bleu N°2 IMPEC) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC198 (Chariot bleu N°2 souflage) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC204 (Chariot Bleu PF N°1 et 2) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC202 (Chariot jaune PFN°1) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC203 (Chariot jaune PFN°2) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC160 (CITERNE 10 000 LITRES VERTICALE EAU DE FORRAGE N°1) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC161 (CITERNE 10 000 LITRES VERTICALE EAU DE FORRAGE N°2) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC162 (CITERNE 10 000 LITRES VERTICALE EAU DE FORRAGE N°3) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC163 (CITERNE 10 000 LITRES VERTICALE EAU DEMINERALISEE N°1) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC164 (CITERNE 10 000 LITRES VERTICALE EAU DEMINERALISEE N°2) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC165 (CITERNE 2 000 LITRES POUR VILLAGEOIS) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC184 (Elevateur hydraulique manuel) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC221 (Groupe electrogene DIESEL 500KVA-400V-50HZ) : Groupe électrogène : consommation de carburant et kWh produits à modéliser séparément.
+Équipement OM002 (Opérateur Coco + autre) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement OM001 (Opérateur R+1) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC231 (Panneaux solaires) : Production solaire non représentée dans kwh_consomme. Prévoir une table de génération séparée.
+Équipement MC186 (Transpalette 2000kg) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC188 (Transpalette 2000kg MP) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC196 (Transpalette 3000kg avec balance soufflage) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC185 (Transpalette avec balance 2000kg) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC187 (Transpalette avec balance 3000kg) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC194 (Transpalette avec balance COCO) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC200 (Transpalette avec balance PF) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC195 (Transpalette COCO) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC191 (Transpalette impec) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC201 (Transpalette PF) : Actif passif ou manuel : aucune consommation électrique modélisée.
+Équipement MC043 (Tapis roulant IMPEC table N°1) : Tapis et convoyeurs.
+Équipement MC085 (Tapis élevateur pour ENS13) : Tapis et convoyeurs.
+Équipement MC090 (Tapis transporteur primaire gauche 2) : Tapis et convoyeurs.
+Équipement MC074 (Tapis élevateur pour ENS2) : Tapis et convoyeurs.
+Équipement MC068 (Tapis PM évacuation pour ENS10) : Tapis et convoyeurs.
+Équipement MC023 (Tapis receptionnaire pour souffleuse Semi-auto2) : Tapis et convoyeurs.
+Équipement MC094 (Tapis transporteur superposé supérieur gauche) : Tapis et convoyeurs.
+Équipement MC117 (Réchaud N°3 pour fûts par le fond) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC069 (Tapis PM évacuation pour ENS11) : Tapis et convoyeurs.
+Équipement MC062 (Tapis PM évacuation pour ENS4) : Tapis et convoyeurs.
+Équipement MC092 (Tapis transporteur primaire droite 2) : Tapis et convoyeurs.
+Équipement MC138 (Tapis transporteur GEL WC) : Tapis et convoyeurs.
+Équipement MC066 (Tapis PM évacuation pour ENS8) : Tapis et convoyeurs.
+Équipement MC087 (Tapis circulaire de gauche) : Tapis et convoyeurs.
+Équipement MC103 (tapis évacuation carton droite 1) : Tapis et convoyeurs.
+Équipement MC019 (Tapis élevateur 1 pour souffleuse semi-auto2) : Tapis et convoyeurs.
+Équipement MC072 (Tapis PM évacuation pour ENS14) : Tapis et convoyeurs.
+Équipement MC078 (Tapis élevateur pour ENS6) : Tapis et convoyeurs.
+Équipement MC061 (Tapis PM évacuation pour ENS3) : Tapis et convoyeurs.
+Équipement MC089 (Tapis transporteur primaire gauche 1) : Tapis et convoyeurs.
+Équipement MC060 (Tapis PM évacuation pour ENS2) : Tapis et convoyeurs.
+Équipement MC080 (Tapis élevateur pour ENS8) : Tapis et convoyeurs.
+Équipement MC101 (tapis évacuation carton gauche 1) : Tapis et convoyeurs.
+Équipement MC059 (Tapis PM évacuation pour ENS1) : Tapis et convoyeurs.
+Équipement MC011 (Unité de chauffage 1) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC091 (Tapis transporteur primaire droite 1) : Tapis et convoyeurs.
+Équipement MC075 (Tapis élevateur pour ENS3) : Tapis et convoyeurs.
+Équipement MC102 (tapis évacuation carton gauche 2) : Tapis et convoyeurs.
+Équipement MC027 (Tapis d'evacuation flacon pour souffleuse auto) : Tapis et convoyeurs.
+Équipement MC082 (Tapis élevateur pour ENS10) : Tapis et convoyeurs.
+Équipement MC153 (Etuve) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC026 (Tapis élevateur pour souffleuse Auto) : Tapis et convoyeurs.
+Équipement MC095 (Tapis transporteur superposé inférieur droite) : Tapis et convoyeurs.
+Équipement MC097 (Tapis transport carton superposé inférieur gauche) : Tapis et convoyeurs.
+Équipement MC071 (Tapis PM évacuation pour ENS13) : Tapis et convoyeurs.
+Équipement MC076 (Tapis élevateur pour ENS4) : Tapis et convoyeurs.
+Équipement MC106 (Scotcheuse COCO2) : Scotcheuse de cartons.
+Équipement MC081 (Tapis élevateur pour ENS9) : Tapis et convoyeurs.
+Équipement MC115 (Réchaud N°1 pour fûts par le fond) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC104 (tapis évacuation carton droite 2) : Tapis et convoyeurs.
+Équipement MC083 (Tapis élevateur pour ENS11) : Tapis et convoyeurs.
+Équipement MC070 (Tapis PM évacuation pour ENS12) : Tapis et convoyeurs.
+Équipement MC088 (Tapis circulaire de droite) : Tapis et convoyeurs.
+Équipement MC079 (Tapis élevateur pour ENS7) : Tapis et convoyeurs.
+Équipement MC064 (Tapis PM évacuation pour ENS6) : Tapis et convoyeurs.
+Équipement MC021 (Tapis élevateur 2 pour souffleuse semi-auto 1) : Tapis et convoyeurs.
+Équipement MC086 (Tapis élevateur pour ENS14) : Tapis et convoyeurs.
+Équipement MC020 (Tapis receptionnaire pour souffleuse semi-auto1) : Tapis et convoyeurs.
+Équipement MC093 (Tapis transporteur superposé inférieur gauche) : Tapis et convoyeurs.
+Équipement MC100 (Tapis transport carton superposé supérieur droite) : Tapis et convoyeurs.
+Équipement MC025 (Tapis d'evacuation flacon pour souffleuse Semi-auto 2) : Tapis et convoyeurs.
+Équipement MC140 (Réchaud pour cires) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC099 (Tapis transport carton superposé inférieur droite) : Tapis et convoyeurs.
+Équipement MC063 (Tapis PM évacuation pour ENS5) : Tapis et convoyeurs.
+Équipement MC118 (Réchaud N°4 pour fûts par le fond) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC105 (Scotcheuse COCO1) : Scotcheuse de cartons.
+Équipement MC022 (Tapis d'evacuation flacon pour souffleuse semi-auto 1) : Tapis et convoyeurs.
+Équipement MC113 (Chauffage par air chaud N°1) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC116 (Réchaud N°2 pour fûts par le fond) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC084 (Tapis élevateur pour ENS12) : Tapis et convoyeurs.
+Équipement MC073 (Tapis élevateur pour ENS1) : Tapis et convoyeurs.
+Équipement MC077 (Tapis élevateur pour ENS5) : Tapis et convoyeurs.
+Équipement MC042 (Scotcheuse IMPEC) : Scotcheuse de cartons.
+Équipement MC044 (Tapis roulant IMPEC table N°2) : Tapis et convoyeurs.
+Équipement MC098 (Tapis transport carton superposé supérieur gauche) : Tapis et convoyeurs.
+Équipement MC014 (Unité de chauffage 2) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC234 (Résistance) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC018 (Tapis élevateur 1 pour souffleuse Semi-auto1) : Tapis et convoyeurs.
+Équipement MC024 (Tapis élevateur 2 pour souffleuse Semi-auto 2) : Tapis et convoyeurs.
+Équipement MC067 (Tapis PM évacuation pour ENS9) : Tapis et convoyeurs.
+Équipement MC114 (Chauffage par air chaud N°2) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC119 (Réchaud N°5 pour fûts par le fond) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC065 (Tapis PM évacuation pour ENS7) : Tapis et convoyeurs.
+Équipement MC096 (Tapis transporteur superposé supérieur droite) : Tapis et convoyeurs.
+Équipement MC121 (Rechaud pour fûtS par le corps) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC040 (Imprimante dateuse B/ Onduleur 2000VA) : Codage/date : taux de défaut lié à l’impression ou à la lisibilité.
+Équipement MC120 (Réchaud N°6 pour fûts par le fond) : Réchaud, résistance, étuve ou unité de chauffage.
+Équipement MC039 (Imprimante dateuse A/ Onduleur 2000VA) : Codage/date : taux de défaut lié à l’impression ou à la lisibilité.
+Équipement MC041 (Imprimante dateuse C/ Onduleur 2000VA) : Codage/date : taux de défaut lié à l’impression ou à la lisibilité.
+Équipement MC135 (Mixeur portatif (pour Baume)) : Mélange, agitation ou cuve de process.
+Équipement MC152 (Mixeur 220V) : Mélange, agitation ou cuve de process.
+Équipement MC154 (Agitateur magnetique) : Mélange, agitation ou cuve de process.
+Équipement MC038 (Fardeleuse automatique N°2) : Fardeleuse avec tunnel thermique.
+Équipement MC176 (Agitateur de produits N°2) : Mélange, agitation ou cuve de process.
+Équipement MC035 (Etiquetteuse automatique N°2) : Étiquetage automatique.
+Équipement MC034 (Etiquetteuse automatique N°1) : Étiquetage automatique.
+Équipement MC232 (Bouchonneuse automatique N°02) : Bouchonneuse automatique.
+Équipement MC033_ (Bouchonneuse automatique N°01_) : Bouchonneuse automatique.
+Équipement MC036 (Etiquetteuse automatique N°3) : Étiquetage automatique.
+Équipement MC233 (Bouchonneuse automatique N°03) : Bouchonneuse automatique.
+Équipement MC111 (Cuve shampoing N°3) : Mélange, agitation ou cuve de process.
+Équipement MC139 (Machine Carmen) : Machine de process non classée plus précisément.
+Équipement MC037 (Fardeleuse automatique N°1) : Fardeleuse avec tunnel thermique.
+Équipement MC125 (Mélangeur javel 1) : Mélange, agitation ou cuve de process.
+Équipement MC108 (Melangeur Baume) : Mélange, agitation ou cuve de process.
+Équipement MC110 (Cuve shampoing N°2) : Mélange, agitation ou cuve de process.
+Équipement MC001 (Melangeur GWC) : Mélange, agitation ou cuve de process.
+Équipement MC178 (Agitateur secondaire) : Mélange, agitation ou cuve de process.
+Équipement MC109 (Cuve shampoing N°1) : Mélange, agitation ou cuve de process.
+Équipement MC177 (Agitateur primaire) : Mélange, agitation ou cuve de process.
+Équipement MC126 (Mélangeur javel 2) : Mélange, agitation ou cuve de process.
+Équipement MC175 (Agitateur de produits N°1) : Mélange, agitation ou cuve de process.
+Équipement MC029 (Remplisseuse semi-automatique 2) : Remplissage automatique ou semi-automatique.
+Équipement MC107 (Mélangeur coco) : Mélange, agitation ou cuve de process.
+Équipement MC131 (Mélangeur R+1) : Mélange, agitation ou cuve de process.
+Équipement MC002 (Mélangeur 2 tonnes N°1) : Mélange, agitation ou cuve de process.
+Équipement MC004 (Mélangeur 2 tonnes N°2) : Mélange, agitation ou cuve de process.
+Équipement MC032 (Remplisseuse automatique N°01) : Remplissage automatique ou semi-automatique.
+Équipement MC127 (Remplisseuse javel (ancien)) : Remplissage automatique ou semi-automatique.
+Équipement MC050 (Ensacheuse automatique N° 6) : Ensacheuse automatique.
+Équipement MC128 (Remplisseuse Javel à 2 becs) : Remplissage automatique ou semi-automatique.
+Équipement MC031 (Remplisseuse semi-automatique 4) : Remplissage automatique ou semi-automatique.
+Équipement MC006 (Mélangeur 2 tonnes N°3) : Mélange, agitation ou cuve de process.
+Équipement MC030 (Remplisseuse semi-automatique 3) : Remplissage automatique ou semi-automatique.
+Équipement MC226 (Remplisseuse automatique N°02) : Remplissage automatique ou semi-automatique.
+Équipement MC230 (Remplisseuse automatique N°03) : Remplissage automatique ou semi-automatique.
+Équipement MC055 (Ensacheuse automatique N° 11) : Ensacheuse automatique.
+Équipement MC028 (Remplisseuse semi-automatique 1) : Remplissage automatique ou semi-automatique.
+Équipement MC132 (Mélangeur 2 tonnes N°4) : Mélange, agitation ou cuve de process.
+Équipement MC051 (Ensacheuse automatique N° 7) : Ensacheuse automatique.
+Équipement MC046 (Ensacheuse automatique N° 2) : Ensacheuse automatique.
+Équipement MC047 (Ensacheuse automatique N° 3) : Ensacheuse automatique.
+Équipement MC057 (Ensacheuse automatique N° 13) : Ensacheuse automatique.
+Équipement MC048 (Ensacheuse automatique N° 4) : Ensacheuse automatique.
+Équipement MC045 (Ensacheuse automatique N° 1) : Ensacheuse automatique.
+Équipement MC053 (Ensacheuse automatique N° 9) : Ensacheuse automatique.
+Équipement MC052 (Ensacheuse automatique N° 8) : Ensacheuse automatique.
+Équipement MC058 (Ensacheuse automatique N° 14) : Ensacheuse automatique.
+Équipement MC049 (Ensacheuse automatique N° 5) : Ensacheuse automatique.
+Équipement MC054 (Ensacheuse automatique N° 10) : Ensacheuse automatique.
+Équipement MC056 (Ensacheuse automatique N° 12) : Ensacheuse automatique.
+Équipement MC016 (Souffleuse automatique à 3 cavitées) : Soufflage : forte consommation, défauts flacons et arrêts significatifs.
+Équipement MC013 (Souffleuse semi automatique 2) : Soufflage : forte consommation, défauts flacons et arrêts significatifs.
+Équipement MC010 (Souffleuse semi automatique 1) : Soufflage : forte consommation, défauts flacons et arrêts significatifs.
