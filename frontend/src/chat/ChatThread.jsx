@@ -1,13 +1,14 @@
 import { useEffect, useRef } from "react";
 import MessageBubble from "./MessageBubble";
 import AIResponse from "./AIResponse";
+import TypingIndicator from "./TypingIndicator";
 
-export default function ChatThread({ messages, onSelectAction }) {
+export default function ChatThread({ messages, isThinking, onSelectAction }) {
   const endRef = useRef(null);
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth" });
-  }, [messages]);
+  }, [messages, isThinking]);
 
   return (
     <div className="flex-1 overflow-y-auto px-6 py-6">
@@ -19,6 +20,7 @@ export default function ChatThread({ messages, onSelectAction }) {
             <AIResponse key={i} response={m} onSelectAction={onSelectAction} />
           )
         )}
+        {isThinking && <TypingIndicator />}
         <div ref={endRef} />
       </div>
     </div>

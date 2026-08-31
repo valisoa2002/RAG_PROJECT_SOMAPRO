@@ -5,6 +5,7 @@ vers text-to-SQL ou RAG, et retourne une réponse structurée.
 
 import logging
 from fastapi import APIRouter, HTTPException
+from mistralai.models import SDKError
 
 from app.models.chat import ChatRequest, ChatResponse
 from app.services.intent_classifier import classify_intent
@@ -17,6 +18,14 @@ from app.services.rag import generate_rag_answer
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/chat", tags=["chat"])
 
+# Message générique renvoyé pour toute panne de l'API Mistral (indisponibilité
+# temporaire, timeout, quota...) : ce sont des pannes tierces hors de notre
+# contrôle, l'utilisateur ne doit jamais voir de stack trace ni de 500 brut.
+_MISTRAL_UNAVAILABLE_MESSAGE = (
+    "Le service d'IA est momentanément indisponible. Veuillez réessayer "
+    "dans quelques instants."
+)
+
 
 @router.post("", response_model=ChatResponse)
 def chat(request: ChatRequest) -> ChatResponse:
@@ -24,11 +33,20 @@ def chat(request: ChatRequest) -> ChatResponse:
     if not question:
         raise HTTPException(status_code=400, detail="La question ne peut pas être vide.")
 
-    intent = classify_intent(question)
+    try:
+        intent = classify_intent(question)
+    except SDKError as e:
+        logger.error("Échec appel Mistral (classification) pour '%s' : %s", question, e)
+        return ChatResponse(text=_MISTRAL_UNAVAILABLE_MESSAGE)
+
     logger.info("Question classée '%s' : %s", intent, question)
 
     if intent == "RAG":
-        result = generate_rag_answer(question)
+        try:
+            result = generate_rag_answer(question)
+        except SDKError as e:
+            logger.error("Échec appel Mistral (RAG) pour '%s' : %s", question, e)
+            return ChatResponse(text=_MISTRAL_UNAVAILABLE_MESSAGE)
         return ChatResponse(
             text=result["text"],
             sources=result["sources"],
@@ -46,6 +64,9 @@ def chat(request: ChatRequest) -> ChatResponse:
                 "en précisant l'atelier, la machine ou la période concernée ?"
             )
         )
+    except SDKError as e:
+        logger.error("Échec appel Mistral (génération SQL) pour '%s' : %s", question, e)
+        return ChatResponse(text=_MISTRAL_UNAVAILABLE_MESSAGE)
 
     try:
         rows = execute_readonly_query(sql)
@@ -55,5 +76,16 @@ def chat(request: ChatRequest) -> ChatResponse:
             text="Une erreur est survenue lors de l'accès aux données. Réessayez ou reformulez votre question."
         )
 
-    formatted = format_sql_result(question, sql, rows)
+    try:
+        formatted = format_sql_result(question, sql, rows)
+    except SDKError as e:
+        logger.error("Échec appel Mistral (formatage) pour '%s' : %s", question, e)
+        # Filet de secours : on a déjà les données, on les renvoie brutes
+        # plutôt que de perdre tout le travail fait jusqu'ici.
+        return ChatResponse(
+            text=f"{len(rows)} résultat(s) trouvé(s), mais la mise en forme a échoué.",
+            table={"columns": list(rows[0].keys()), "rows": [list(r.values()) for r in rows[:50]]} if rows else None,
+            debug_sql=sql,
+        )
+
     return ChatResponse(**formatted, debug_sql=sql)

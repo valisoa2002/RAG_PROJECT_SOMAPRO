@@ -20,7 +20,7 @@ export default function App() {
         <Topbar isDark={isDark} onToggleTheme={toggleTheme} />
 
         {hasMessages ? (
-          <ChatThread messages={messages} onSelectAction={sendMessage} />
+          <ChatThread messages={messages} isThinking={isThinking} onSelectAction={sendMessage} />
         ) : (
           <LandingScreen onAsk={sendMessage} />
         )}

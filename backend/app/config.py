@@ -21,9 +21,23 @@ class Settings(BaseSettings):
     mistral_model_sql: str = "mistral-large-latest"
     mistral_model_chat: str = "mistral-large-latest"
     mistral_model_embed: str = "mistral-embed"
+    # Modèle léger pour les tâches triviales (classification binaire,
+    # mise en forme JSON) qui n'ont pas besoin de la puissance du modèle
+    # "large" : réduit fortement la latence bout-en-bout, qui aujourd'hui
+    # enchaîne 3 appels séquentiels sur le modèle large pour une seule
+    # question (classification -> génération SQL -> formatage).
+    mistral_model_light: str = "mistral-small-latest"
 
     sql_max_rows: int = 500
     sql_timeout_seconds: int = 10
+    # Timeout des appels à l'API Mistral (tous services confondus). Sans
+    # cette limite, le client mistralai n'a AUCUN timeout par défaut : un
+    # appel réseau qui ne répond jamais bloque le thread FastAPI
+    # indéfiniment (constaté : endpoint /api/chat qui "tourne sans fin"
+    # dans Swagger UI, sans jamais lever d'exception ni déclencher notre
+    # gestion SDKError dans chat.py). 30s couvre confortablement les
+    # prompts volumineux (ex: schema_context.py) sur mistral-large-latest.
+    mistral_timeout_seconds: int = 30
 
     class Config:
         env_file = ".env"

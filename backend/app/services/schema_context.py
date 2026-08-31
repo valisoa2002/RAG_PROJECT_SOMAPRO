@@ -58,8 +58,42 @@ TABLE gold.dim_temps (grain : un jour calendaire, PARTAGÉE par tous les domaine
 
 TABLE gold.dim_motif_arret
   - motif_key (clé)
-  - type_arret, motif (texte)
-  - est_planifie (booléen)
+  - type_arret (texte) : SEULEMENT 2 valeurs possibles, exactement
+    'Non Planifié' ou 'Planifié' (avec accents, casse exacte). Ne jamais
+    utiliser 'Panne' comme valeur de type_arret, ça n'existe pas dans
+    cette colonne — "panne" est une valeur de la colonne motif (voir
+    ci-dessous), sous le type_arret 'Non Planifié'.
+  - motif (texte) : motif détaillé de l'arrêt. Valeurs sous
+    type_arret = 'Non Planifié' : 'Panne', 'Accident de travail',
+    'Attente Bacs', 'Attente Cuve', 'Attente gerbeur', 'Attente PDR',
+    'Attente Vrac', "Baisse de pression d'air", "Changement d'outils",
+    'Coupure courant', "Coupure d'eau", "Evacuation d'urgence",
+    'Manque effectif production', 'Non-conformité produit (bloqué)',
+    'Problème aération', 'Réglage machine', 'Rupture MP'.
+    Valeurs sous type_arret = 'Planifié' : 'Attente mousse',
+    'Changement de bobine', 'Changement de film', "Changement d'étiquette",
+    'Changement moule', 'Démarrage machine', 'Essai',
+    'Graissage / lubrification', 'Maintenance conditionnelle',
+    'Nettoyage atelier', "Nettoyage fin d'équipe", 'Nettoyage machine',
+    'Pause', 'Préchauffage', 'Sensibilisation sécurité / 5S / Lean',
+    'Transfert', 'Validation démarrage production'.
+  - est_planifie (booléen) : ANOMALIE DE DONNÉES CONNUE, cette colonne
+    vaut TRUE pour toutes les lignes actuellement (y compris pour des
+    motifs non planifiés comme 'Panne' ou 'Accident de travail') — ne
+    JAMAIS l'utiliser pour distinguer planifié/non-planifié, se fier
+    uniquement à type_arret.
+
+RÈGLES MÉTIER — ARRÊTS/PANNES :
+  - "panne(s)" dans une question utilisateur -> filtrer sur
+    dma.motif = 'Panne' (PAS type_arret = 'Panne', qui n'existe pas).
+  - "arrêt(s) non planifié(s)" (sens large, au-delà des seules pannes)
+    -> filtrer sur dma.type_arret = 'Non Planifié'.
+  - Si le mot "panne" est utilisé au sens large pour désigner tout
+    incident/dysfonctionnement (pas seulement le motif exact 'Panne'),
+    envisager aussi motif IN ('Panne', 'Accident de travail',
+    'Coupure courant', 'Baisse de pression d''air', 'Réglage machine')
+    selon le contexte de la question — mais par défaut, "panne" seul
+    signifie motif = 'Panne'.
 
 ════════════════════════════════════════════════════════════════
 DOMAINE ÉNERGIE
