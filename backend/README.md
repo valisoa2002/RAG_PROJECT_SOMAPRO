@@ -88,6 +88,19 @@ docker exec -i data_pipeline-postgres-1 psql -U airflow -d airflow \
 
 Reportez le même mot de passe dans `.env` (`PG_PASSWORD`).
 
+Et redonner l'accès aux utilisateurs sélectionnées afin de pouvoir ingérer des nouveaux documents
+```sql
+GRANT USAGE ON SCHEMA rag TO valisoa_chat_ro;
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON TABLE rag.document_chunks
+TO valisoa_chat_ro;
+
+GRANT USAGE, SELECT, UPDATE
+ON SEQUENCE rag.document_chunks_id_seq
+TO valisoa_chat_ro;
+```
+
 ## 5. Extraire et indexer les documents pour le RAG
 
 **Étape A — Extraire les colonnes texte libre** de `validated.*` (elles
